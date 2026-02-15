@@ -1,0 +1,9 @@
+transformers
+datasets
+peft
+accelerate
+evaluate
+seqeval
+scikit-learn
+torch
+matplotlib
